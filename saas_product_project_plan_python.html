@@ -1,0 +1,186 @@
+
+<style>
+  h2.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+  .phase{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1.25rem 1.5rem;margin-bottom:1rem}
+  .phase-header{display:flex;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap}
+  .phase-badge{display:inline-flex;align-items:center;padding:3px 12px;border-radius:20px;font-size:11px;font-weight:500;white-space:nowrap}
+  .week-chip{font-size:11px;color:var(--color-text-tertiary);background:var(--color-background-secondary);padding:3px 10px;border-radius:20px;white-space:nowrap}
+  .task-row{display:flex;align-items:flex-start;gap:10px;padding:7px 0;border-top:0.5px solid var(--color-border-tertiary)}
+  .task-dot{width:6px;height:6px;border-radius:50%;margin-top:6px;flex-shrink:0}
+  .task-text{font-size:13px;color:var(--color-text-secondary);line-height:1.5}
+  .task-text strong{color:var(--color-text-primary);font-weight:500}
+  .stack-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .stack-tag{font-size:11px;font-weight:500;padding:3px 10px;border-radius:20px}
+  .resume-box{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:10px 14px;margin-bottom:8px}
+  .resume-box p{font-size:12px;color:var(--color-text-secondary);margin:0;font-style:italic;line-height:1.6}
+  .resume-label{font-size:11px;font-weight:500;color:var(--color-text-tertiary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+  .metric-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:1rem 0}
+  .metric-card{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:12px 14px}
+  .metric-card .num{font-size:22px;font-weight:500;color:var(--color-text-primary)}
+  .metric-card .lbl{font-size:11px;color:var(--color-text-tertiary);margin-top:2px}
+  .ask-btn{background:transparent;border:0.5px solid var(--color-border-secondary);border-radius:var(--border-radius-md);padding:6px 14px;font-size:12px;color:var(--color-text-secondary);cursor:pointer;margin-top:10px}
+  .ask-btn:hover{background:var(--color-background-secondary)}
+  .arch-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+  .arch-box{background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:8px 14px;font-size:12px;color:var(--color-text-secondary);display:flex;flex-direction:column;gap:3px;min-width:110px}
+  .arch-box strong{font-size:13px;font-weight:500;color:var(--color-text-primary)}
+  .idea-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-bottom:1rem}
+  .idea-card{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:12px 14px}
+  .idea-title{font-size:13px;font-weight:500;color:var(--color-text-primary);margin-bottom:4px}
+  .idea-desc{font-size:12px;color:var(--color-text-secondary);line-height:1.5}
+</style>
+
+<h2 class="sr-only">Detailed project plan for building a full-stack SaaS product using Python, organized by phases with architecture, tech stack, and resume bullets.</h2>
+
+<div style="padding:.5rem 0 .5rem">
+
+  <div class="metric-grid">
+    <div class="metric-card"><div class="num">8</div><div class="lbl">weeks total</div></div>
+    <div class="metric-card"><div class="num">500+</div><div class="lbl">target users</div></div>
+    <div class="metric-card"><div class="num">3</div><div class="lbl">monetization tiers</div></div>
+    <div class="metric-card"><div class="num">99.5%</div><div class="lbl">uptime SLA target</div></div>
+  </div>
+
+  <div style="margin-bottom:1rem">
+    <p style="font-size:13px;color:var(--color-text-secondary);margin:0 0 10px">Recommended project idea — pick the one that excites you most:</p>
+    <div class="idea-grid">
+      <div class="idea-card">
+        <div class="idea-title"><i class="ti ti-file-text" style="font-size:14px;margin-right:5px;vertical-align:-2px" aria-hidden="true"></i>AI resume reviewer</div>
+        <div class="idea-desc">Upload a resume + JD, get AI-powered gap analysis and rewrite suggestions</div>
+      </div>
+      <div class="idea-card">
+        <div class="idea-title"><i class="ti ti-link" style="font-size:14px;margin-right:5px;vertical-align:-2px" aria-hidden="true"></i>Developer link-in-bio</div>
+        <div class="idea-desc">Customizable profile page with GitHub stats, projects, and blog — like Linktree for devs</div>
+      </div>
+      <div class="idea-card">
+        <div class="idea-title"><i class="ti ti-chart-line" style="font-size:14px;margin-right:5px;vertical-align:-2px" aria-hidden="true"></i>API usage tracker</div>
+        <div class="idea-desc">Monitor, alert, and visualize third-party API costs and quotas for teams</div>
+      </div>
+      <div class="idea-card">
+        <div class="idea-title"><i class="ti ti-checklist" style="font-size:14px;margin-right:5px;vertical-align:-2px" aria-hidden="true"></i>Micro habit tracker</div>
+        <div class="idea-desc">Daily habit logging with streak analytics, heatmaps, and team accountability</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="phase">
+    <div class="phase-header">
+      <span class="phase-badge" style="background:#EEF0FE;color:#534AB7;"><i class="ti ti-layout-grid" style="font-size:13px;margin-right:5px" aria-hidden="true"></i>Phase 1 — Foundation & auth</span>
+      <span class="week-chip">Weeks 1–2</span>
+    </div>
+    <div class="arch-row">
+      <div class="arch-box"><strong>Backend</strong>FastAPI + Python</div>
+      <div class="arch-box"><strong>Database</strong>PostgreSQL + SQLAlchemy</div>
+      <div class="arch-box"><strong>Auth</strong>JWT + OAuth2</div>
+      <div class="arch-box"><strong>Frontend</strong>React + Tailwind</div>
+      <div class="arch-box"><strong>Infra</strong>Docker + Railway/Render</div>
+    </div>
+    <div class="task-row"><div class="task-dot" style="background:#534AB7"></div><div class="task-text"><strong>Bootstrap FastAPI project</strong> — project structure, Alembic migrations, Pydantic models, environment config via <code>pydantic-settings</code></div></div>
+    <div class="task-row"><div class="task-dot" style="background:#534AB7"></div><div class="task-text"><strong>User auth system</strong> — email/password registration, JWT access + refresh tokens, Google OAuth2 via <code>authlib</code>, email verification with SendGrid</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#534AB7"></div><div class="task-text"><strong>Core data models</strong> — <code>users</code>, <code>subscriptions</code>, <code>audit_logs</code> tables; role-based access control (free / pro / admin)</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#534AB7"></div><div class="task-text"><strong>CI/CD pipeline</strong> — GitHub Actions: pytest → lint (ruff) → Docker build → deploy to Railway; preview deployments on PRs</div></div>
+    <div class="stack-row">
+      <span class="stack-tag" style="background:#EEF0FE;color:#534AB7;">FastAPI</span>
+      <span class="stack-tag" style="background:#EEF0FE;color:#534AB7;">PostgreSQL</span>
+      <span class="stack-tag" style="background:#EEF0FE;color:#534AB7;">SQLAlchemy</span>
+      <span class="stack-tag" style="background:#EEF0FE;color:#534AB7;">Alembic</span>
+      <span class="stack-tag" style="background:#EEF0FE;color:#534AB7;">JWT + OAuth2</span>
+      <span class="stack-tag" style="background:#EEF0FE;color:#534AB7;">Docker</span>
+    </div>
+    <button class="ask-btn" onclick="sendPrompt('Write the FastAPI project structure and auth setup with JWT + Google OAuth2 for a SaaS app ↗')">Show me the FastAPI auth setup ↗</button>
+  </div>
+
+  <div class="phase">
+    <div class="phase-header">
+      <span class="phase-badge" style="background:#E1F5EE;color:#0F6E56;"><i class="ti ti-tools" style="font-size:13px;margin-right:5px" aria-hidden="true"></i>Phase 2 — Core product features</span>
+      <span class="week-chip">Weeks 2–4</span>
+    </div>
+    <div class="task-row"><div class="task-dot" style="background:#0F6E56"></div><div class="task-text"><strong>Build the primary feature set</strong> — the 3–4 core CRUD endpoints that define your product's value; focus on the one thing users come back for daily</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#0F6E56"></div><div class="task-text"><strong>Async background tasks</strong> — use <code>Celery + Redis</code> for heavy operations (PDF processing, email sends, AI calls); <code>celery beat</code> for scheduled jobs (daily digest, reminders)</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#0F6E56"></div><div class="task-text"><strong>File uploads</strong> — presigned S3 URLs via <code>boto3</code> for direct browser-to-S3 upload; store metadata in Postgres; serve via CloudFront CDN</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#0F6E56"></div><div class="task-text"><strong>React frontend</strong> — dashboard, settings, onboarding flow; <code>React Query</code> for server state; protected routes; mobile-responsive with Tailwind</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#0F6E56"></div><div class="task-text"><strong>Write tests</strong> — pytest with <code>httpx</code> async client; aim for 80%+ coverage on API routes; factory-boy for test fixtures</div></div>
+    <div class="stack-row">
+      <span class="stack-tag" style="background:#E1F5EE;color:#0F6E56;">Celery + Redis</span>
+      <span class="stack-tag" style="background:#E1F5EE;color:#0F6E56;">S3 + boto3</span>
+      <span class="stack-tag" style="background:#E1F5EE;color:#0F6E56;">React Query</span>
+      <span class="stack-tag" style="background:#E1F5EE;color:#0F6E56;">pytest</span>
+      <span class="stack-tag" style="background:#E1F5EE;color:#0F6E56;">Tailwind CSS</span>
+    </div>
+    <button class="ask-btn" onclick="sendPrompt('Write a Celery + Redis async task setup with FastAPI for background job processing ↗')">Show me the Celery setup ↗</button>
+  </div>
+
+  <div class="phase">
+    <div class="phase-header">
+      <span class="phase-badge" style="background:#FAEEDA;color:#854F0B;"><i class="ti ti-credit-card" style="font-size:13px;margin-right:5px" aria-hidden="true"></i>Phase 3 — Billing & monetization</span>
+      <span class="week-chip">Weeks 4–5</span>
+    </div>
+    <div class="task-row"><div class="task-dot" style="background:#854F0B"></div><div class="task-text"><strong>Stripe integration</strong> — <code>stripe-python</code>: checkout session, subscription webhooks (<code>customer.subscription.updated</code>, <code>invoice.paid</code>, <code>invoice.payment_failed</code>), customer portal</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#854F0B"></div><div class="task-text"><strong>Plan enforcement</strong> — middleware that checks subscription tier on protected routes; feature flags per plan stored in Postgres; graceful degradation for expired plans</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#854F0B"></div><div class="task-text"><strong>Usage metering</strong> — track per-user consumption (API calls, file storage, seats); expose usage dashboard in the UI; email alerts at 80% quota</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#854F0B"></div><div class="task-text"><strong>Free tier with upgrade prompts</strong> — generous free plan to drive signups; contextual upgrade nudges when user hits a limit</div></div>
+    <div class="stack-row">
+      <span class="stack-tag" style="background:#FAEEDA;color:#854F0B;">Stripe</span>
+      <span class="stack-tag" style="background:#FAEEDA;color:#854F0B;">stripe-python</span>
+      <span class="stack-tag" style="background:#FAEEDA;color:#854F0B;">Webhooks</span>
+      <span class="stack-tag" style="background:#FAEEDA;color:#854F0B;">Feature flags</span>
+      <span class="stack-tag" style="background:#FAEEDA;color:#854F0B;">Usage metering</span>
+    </div>
+    <button class="ask-btn" onclick="sendPrompt('Write a Stripe subscription webhook handler in FastAPI with Python ↗')">Show me the Stripe webhook handler ↗</button>
+  </div>
+
+  <div class="phase">
+    <div class="phase-header">
+      <span class="phase-badge" style="background:#E6F1FB;color:#185FA5;"><i class="ti ti-users" style="font-size:13px;margin-right:5px" aria-hidden="true"></i>Phase 4 — Growth & real users</span>
+      <span class="week-chip">Weeks 5–6</span>
+    </div>
+    <div class="task-row"><div class="task-dot" style="background:#185FA5"></div><div class="task-text"><strong>Launch on Product Hunt & Reddit</strong> — post on r/SideProject, r/Python, r/webdev; submit to PH; aim for 100 signups in week 1 of launch</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#185FA5"></div><div class="task-text"><strong>Email onboarding sequence</strong> — welcome email on signup, feature tip on day 3, upgrade nudge on day 7 via SendGrid dynamic templates</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#185FA5"></div><div class="task-text"><strong>Referral system</strong> — unique referral link per user; reward both referrer and new user with bonus credits or extended trial; track conversions in Postgres</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#185FA5"></div><div class="task-text"><strong>Analytics</strong> — PostHog (open-source) for user event tracking: signups, feature usage, conversion funnel, churn; no cookie-wall needed</div></div>
+    <div class="stack-row">
+      <span class="stack-tag" style="background:#E6F1FB;color:#185FA5;">SendGrid</span>
+      <span class="stack-tag" style="background:#E6F1FB;color:#185FA5;">PostHog</span>
+      <span class="stack-tag" style="background:#E6F1FB;color:#185FA5;">Product Hunt</span>
+      <span class="stack-tag" style="background:#E6F1FB;color:#185FA5;">Referral system</span>
+    </div>
+  </div>
+
+  <div class="phase">
+    <div class="phase-header">
+      <span class="phase-badge" style="background:#E1F5EE;color:#0F6E56;"><i class="ti ti-chart-bar" style="font-size:13px;margin-right:5px" aria-hidden="true"></i>Phase 5 — Observability & reliability</span>
+      <span class="week-chip">Weeks 6–7</span>
+    </div>
+    <div class="task-row"><div class="task-dot" style="background:#0F6E56"></div><div class="task-text"><strong>Error tracking</strong> — Sentry SDK for Python + React; capture unhandled exceptions with user context, breadcrumbs, and release tracking</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#0F6E56"></div><div class="task-text"><strong>Structured logging</strong> — <code>structlog</code> with JSON output; include <code>request_id</code>, <code>user_id</code>, <code>duration_ms</code> on every log line; ship to Loki or CloudWatch</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#0F6E56"></div><div class="task-text"><strong>Uptime monitoring</strong> — Better Uptime or UptimeRobot pinging <code>/health</code> endpoint every 60s; PagerDuty alert on downtime</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#0F6E56"></div><div class="task-text"><strong>DB query optimization</strong> — identify slow queries with <code>pg_stat_statements</code>; add missing indexes; cache frequent reads in Redis with <code>aiocache</code></div></div>
+    <div class="stack-row">
+      <span class="stack-tag" style="background:#E1F5EE;color:#0F6E56;">Sentry</span>
+      <span class="stack-tag" style="background:#E1F5EE;color:#0F6E56;">structlog</span>
+      <span class="stack-tag" style="background:#E1F5EE;color:#0F6E56;">aiocache</span>
+      <span class="stack-tag" style="background:#E1F5EE;color:#0F6E56;">pg_stat_statements</span>
+      <span class="stack-tag" style="background:#E1F5EE;color:#0F6E56;">Better Uptime</span>
+    </div>
+  </div>
+
+  <div class="phase">
+    <div class="phase-header">
+      <span class="phase-badge" style="background:#FAECE7;color:#993C1D;"><i class="ti ti-file-description" style="font-size:13px;margin-right:5px" aria-hidden="true"></i>Phase 6 — Resume packaging</span>
+      <span class="week-chip">Week 8</span>
+    </div>
+    <div class="task-row"><div class="task-dot" style="background:#993C1D"></div><div class="task-text"><strong>Polish the GitHub README</strong> — product screenshots, architecture diagram, local dev instructions, live demo link, tech stack badges</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#993C1D"></div><div class="task-text"><strong>Capture metrics</strong> — total signups, DAU/MAU, paid conversions, uptime %, p99 API latency — screenshot the PostHog + Stripe dashboards for portfolio</div></div>
+    <div class="task-row"><div class="task-dot" style="background:#993C1D"></div><div class="task-text"><strong>Write a case study post</strong> — short dev.to or personal blog post about what you built, tradeoffs made, and what you learned; link it from resume and GitHub</div></div>
+    <button class="ask-btn" onclick="sendPrompt('Write a polished GitHub README for a Python SaaS project ↗')">Write the GitHub README ↗</button>
+  </div>
+
+  <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1.25rem 1.5rem">
+    <div style="font-size:13px;font-weight:500;color:var(--color-text-primary);margin-bottom:10px"><i class="ti ti-star" style="font-size:15px;margin-right:6px;vertical-align:-2px" aria-hidden="true"></i>Resume bullets (copy-paste ready)</div>
+    <div class="resume-box"><div class="resume-label">Ownership bullet</div><p>"Built and shipped a full-stack SaaS product (FastAPI + React + PostgreSQL) from 0 to 500+ users; implemented Stripe billing with 3 subscription tiers and achieved 99.5% uptime over 3 months."</p></div>
+    <div class="resume-box"><div class="resume-label">Backend bullet</div><p>"Designed async task pipeline using Celery + Redis for background processing; reduced API response times by 65% by offloading heavy operations and caching frequent DB reads."</p></div>
+    <div class="resume-box"><div class="resume-label">Engineering quality bullet</div><p>"Maintained 85% test coverage (pytest) with a CI/CD pipeline on GitHub Actions; integrated Sentry error tracking and structured logging — reduced mean time to resolution (MTTR) by 50%."</p></div>
+    <div class="resume-box"><div class="resume-label">Growth bullet</div><p>"Grew to 500 users in 6 weeks via Product Hunt launch and Reddit posts; built referral system that drove 30% of new signups organically."</p></div>
+    <button class="ask-btn" onclick="sendPrompt('Help me tailor these SaaS project resume bullets for an Amazon SDE-2 job description ↗')">Tailor for a specific job description ↗</button>
+  </div>
+
+</div>

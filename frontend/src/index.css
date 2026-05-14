@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  
+  body {
+    @apply font-sans antialiased bg-slate-950 text-slate-100;
+    background-image: 
+      radial-gradient(ellipse at 20% 50%, rgba(99, 102, 241, 0.08) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 20%, rgba(139, 92, 246, 0.06) 0%, transparent 60%);
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-slate-900; }
+  ::-webkit-scrollbar-thumb { @apply bg-slate-700 rounded-full; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm
+           bg-gradient-to-r from-brand-600 to-brand-500 text-white
+           hover:from-brand-500 hover:to-brand-400
+           active:scale-95 transition-all duration-200
+           shadow-lg shadow-brand-900/40 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm
+           bg-slate-800 text-slate-200 border border-slate-700
+           hover:bg-slate-700 hover:border-slate-600
+           active:scale-95 transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-slate-900/80 backdrop-blur-sm border border-slate-800/80 rounded-2xl p-6;
+  }
+
+  .input {
+    @apply w-full px-4 py-3 rounded-xl bg-slate-800 border border-slate-700 text-slate-100
+           placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent
+           transition-all duration-200 text-sm;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .badge-free    { @apply badge bg-slate-800 text-slate-400; }
+  .badge-pro     { @apply badge bg-brand-900/60 text-brand-400 border border-brand-800; }
+  .badge-enterprise { @apply badge bg-amber-900/60 text-amber-400 border border-amber-800; }
+
+  .score-ring {
+    @apply relative inline-flex items-center justify-center rounded-full;
+  }
+
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl;
+  }
+}
+
+/* Score circle gradient */
+.score-gradient-high   { background: conic-gradient(#22c55e var(--pct), #1e293b 0); }
+.score-gradient-medium { background: conic-gradient(#f59e0b var(--pct), #1e293b 0); }
+.score-gradient-low    { background: conic-gradient(#ef4444 var(--pct), #1e293b 0); }
+
+/* Upload zone pulse animation */
+@keyframes borderPulse {
+  0%, 100% { border-color: rgb(99 102 241 / 0.4); }
+  50%       { border-color: rgb(99 102 241 / 0.8); }
+}
+.upload-zone-active { animation: borderPulse 1.5s infinite; }

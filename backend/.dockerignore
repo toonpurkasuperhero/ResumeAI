@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.env
+*.pdf
+*.docx
+uploads/
+test.db
+htmlcov/
+.coverage
